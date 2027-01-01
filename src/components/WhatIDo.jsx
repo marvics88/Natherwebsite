@@ -1,0 +1,2 @@
+const services=["Video Editor","Cinematographer","Video Content / Film Director"];
+export function WhatIDo(){return <section className="services section-wrap" id="about"><div className="section-heading"><p className="eyebrow">01 / What I do</p><h2>From first frame<br/>to final feeling.</h2></div><div className="service-list">{services.map((s,i)=><article className="service-row" key={s}><span className="service-number">0{i+1}</span><h3>{s}</h3><span className="service-arrow">↗</span></article>)}</div></section>}
